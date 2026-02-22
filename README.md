@@ -105,3 +105,4 @@ Sources (historical backfills + live updates)
 - Payments marked `SUCCESS` represent revenue.
 - All timestamps are normalized to UTC.
 - Data volume fits within pandas memory constraints.
+minor update
